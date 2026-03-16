@@ -1,0 +1,51 @@
+customer_id,name,dob,phone,email,address,create_tsp
+CUS20260306_00001,Amit Roy,1968-12-09,8561086937,amit.roy1@bank.com,"Kharadi, Pune",2026-03-06 11:58:35
+CUS20260306_00002,Nabil Joshi,2001-03-07,8338237146,nabil.joshi2@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00003,Isha Chopra,1994-12-03,8110864310,isha.chopra3@bank.com,"Kharadi, Pune",2026-03-06 11:58:35
+CUS20260306_00004,Vikram D'Souza,2005-08-26,7202597621,vikram.dsouza4@bank.com,"Hadapsar, Pune",2026-03-06 11:58:35
+CUS20260306_00005,Amit Reddy,1993-10-23,8092886702,amit.reddy5@bank.com,"Kharadi, Pune",2026-03-06 11:58:35
+CUS20260306_00006,Zara Gupta,2002-12-12,9117952566,zara.gupta6@bank.com,"Chinchwad, Pune",2026-03-06 11:58:35
+CUS20260306_00007,Rani Gupta,1985-07-11,8933126687,rani.gupta7@bank.com,"Chinchwad, Pune",2026-03-06 11:58:35
+CUS20260306_00008,Rahul D'Souza,1997-11-10,8678302171,rahul.dsouza8@bank.com,"Shivaji Nagar, Pune",2026-03-06 11:58:35
+CUS20260306_00009,Isha Iyer,1982-05-14,8881508126,isha.iyer9@bank.com,"Hinjewadi, Pune",2026-03-06 11:58:35
+CUS20260306_00010,Isha Chopra,1977-04-13,9551509550,isha.chopra10@bank.com,"Kharadi, Pune",2026-03-06 11:58:35
+CUS20260306_00011,Rahul Patel,1995-06-12,6750062617,rahul.patel11@bank.com,"Pimpri, Pune",2026-03-06 11:58:35
+CUS20260306_00012,Amit Joshi,1994-12-17,9335460483,amit.joshi12@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00013,Arjun Sharma,1973-07-11,8050167171,arjun.sharma13@bank.com,"Viman Nagar, Pune",2026-03-06 11:58:35
+CUS20260306_00014,Zara Iyer,1997-12-27,6729067230,zara.iyer14@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00015,Isha Bose,1979-08-22,7726520112,isha.bose15@bank.com,"Hadapsar, Pune",2026-03-06 11:58:35
+CUS20260306_00016,Amit Bhatt,1988-07-09,9607369841,amit.bhatt16@bank.com,"Hinjewadi, Pune",2026-03-06 11:58:35
+CUS20260306_00017,Rohan D'Souza,1970-05-17,6140563409,rohan.dsouza17@bank.com,"Chinchwad, Pune",2026-03-06 11:58:35
+CUS20260306_00018,Neha Chopra,1989-07-14,6921829536,neha.chopra18@bank.com,"Kharadi, Pune",2026-03-06 11:58:35
+CUS20260306_00019,Amit Joshi,1996-10-03,9650297272,amit.joshi19@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00020,Nabil D'Souza,2007-10-05,8461555772,nabil.dsouza20@bank.com,"Wakad, Pune",2026-03-06 11:58:35
+CUS20260306_00021,Rohan Patel,2003-06-14,7936221277,rohan.patel21@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00022,Priya Reddy,1989-01-07,8495647463,priya.reddy22@bank.com,"Kharadi, Pune",2026-03-06 11:58:35
+CUS20260306_00023,Vikram Iyer,2000-06-28,9385257914,vikram.iyer23@bank.com,"Wakad, Pune",2026-03-06 11:58:35
+CUS20260306_00024,Amit Roy,1983-09-13,8111212515,amit.roy24@bank.com,"Hinjewadi, Pune",2026-03-06 11:58:35
+CUS20260306_00025,Zara Bhatt,1996-04-26,9859791284,zara.bhatt25@bank.com,"Viman Nagar, Pune",2026-03-06 11:58:35
+CUS20260306_00026,Amit Chopra,1978-01-14,6769766039,amit.chopra26@bank.com,"Hinjewadi, Pune",2026-03-06 11:58:35
+CUS20260306_00027,Vikram Bose,1996-03-18,7194895080,vikram.bose27@bank.com,"Hinjewadi, Pune",2026-03-06 11:58:35
+CUS20260306_00028,Lakshmi Verma,2000-12-28,9551883481,lakshmi.verma28@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00029,Arjun Chopra,2001-02-05,9609414060,arjun.chopra29@bank.com,"Hinjewadi, Pune",2026-03-06 11:58:35
+CUS20260306_00030,Lakshmi Patel,1995-08-25,7921543708,lakshmi.patel30@bank.com,"Chinchwad, Pune",2026-03-06 11:58:35
+CUS20260306_00031,Anil Verma,1979-09-06,7622322952,anil.verma31@bank.com,"Kothrud, Pune",2026-03-06 11:58:35
+CUS20260306_00032,Fatima Gupta,1980-08-20,6047104625,fatima.gupta32@bank.com,"Chinchwad, Pune",2026-03-06 11:58:35
+CUS20260306_00033,Arjun Reddy,2002-08-28,8193428610,arjun.reddy33@bank.com,"Hadapsar, Pune",2026-03-06 11:58:35
+CUS20260306_00034,Rani Sharma,2004-07-12,7028228953,rani.sharma34@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00035,Rani Chopra,2001-05-17,9507669522,rani.chopra35@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00036,Rohan Chopra,2002-12-04,6882206587,rohan.chopra36@bank.com,"Wakad, Pune",2026-03-06 11:58:35
+CUS20260306_00037,Vikram Joshi,1983-07-22,8738930634,vikram.joshi37@bank.com,"Baner, Pune",2026-03-06 11:58:35
+CUS20260306_00038,Fatima Bhatt,2004-08-25,9860022422,fatima.bhatt38@bank.com,"Kharadi, Pune",2026-03-06 11:58:35
+CUS20260306_00039,Rahul Iyer,1991-06-05,8366953026,rahul.iyer39@bank.com,"Baner, Pune",2026-03-06 11:58:35
+CUS20260306_00040,Arjun Bose,1993-10-19,7216800338,arjun.bose40@bank.com,"Wakad, Pune",2026-03-06 11:58:35
+CUS20260306_00041,Suresh Bhatt,1971-05-20,6329048690,suresh.bhatt41@bank.com,"Shivaji Nagar, Pune",2026-03-06 11:58:35
+CUS20260306_00042,Rahul Khan,1973-11-19,6429411592,rahul.khan42@bank.com,"Aundh, Pune",2026-03-06 11:58:35
+CUS20260306_00043,Meera Khan,1977-04-20,7199283247,meera.khan43@bank.com,"Kothrud, Pune",2026-03-06 11:58:35
+CUS20260306_00044,Rahul Verma,1967-01-02,6869991901,rahul.verma44@bank.com,"Hinjewadi, Pune",2026-03-06 11:58:35
+CUS20260306_00045,Vikram Singh,1969-05-16,9131358197,vikram.singh45@bank.com,"Kothrud, Pune",2026-03-06 11:58:35
+CUS20260306_00046,Fatima Gupta,1993-04-24,8400629606,fatima.gupta46@bank.com,"Chinchwad, Pune",2026-03-06 11:58:35
+CUS20260306_00047,Rohan Iyer,1968-10-07,9935969845,rohan.iyer47@bank.com,"Chinchwad, Pune",2026-03-06 11:58:35
+CUS20260306_00048,Neha Sharma,1978-12-05,7630171877,neha.sharma48@bank.com,"Viman Nagar, Pune",2026-03-06 11:58:35
+CUS20260306_00049,Amit Reddy,1983-11-02,8668274357,amit.reddy49@bank.com,"Shivaji Nagar, Pune",2026-03-06 11:58:35
+CUS20260306_00050,Zara Bose,2005-11-23,9093764794,zara.bose50@bank.com,"Wakad, Pune",2026-03-06 11:58:35

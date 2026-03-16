@@ -1,0 +1,400 @@
+[2026-03-11T09:35:22.838+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: finance_data_pipeline.run_bank_ingestion manual__2026-03-11T09:34:54.301204+00:00 [queued]>
+[2026-03-11T09:35:22.847+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: finance_data_pipeline.run_bank_ingestion manual__2026-03-11T09:34:54.301204+00:00 [queued]>
+[2026-03-11T09:35:22.849+0000] {taskinstance.py:2193} INFO - Starting attempt 1 of 2
+[2026-03-11T09:35:22.870+0000] {taskinstance.py:2217} INFO - Executing <Task(BashOperator): run_bank_ingestion> on 2026-03-11 09:34:54.301204+00:00
+[2026-03-11T09:35:22.883+0000] {standard_task_runner.py:60} INFO - Started process 1539 to run task
+[2026-03-11T09:35:22.890+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'finance_data_pipeline', 'run_bank_ingestion', 'manual__2026-03-11T09:34:54.301204+00:00', '--job-id', '12', '--raw', '--subdir', 'DAGS_FOLDER/finance-pipeline-dag.py', '--cfg-path', '/tmp/tmp60wmg439']
+[2026-03-11T09:35:22.894+0000] {standard_task_runner.py:88} INFO - Job 12: Subtask run_bank_ingestion
+[2026-03-11T09:35:23.018+0000] {task_command.py:423} INFO - Running <TaskInstance: finance_data_pipeline.run_bank_ingestion manual__2026-03-11T09:34:54.301204+00:00 [running]> on host 890d203e85a6
+[2026-03-11T09:35:23.117+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='finance_data_pipeline' AIRFLOW_CTX_TASK_ID='run_bank_ingestion' AIRFLOW_CTX_EXECUTION_DATE='2026-03-11T09:34:54.301204+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-11T09:34:54.301204+00:00'
+[2026-03-11T09:35:23.121+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-11T09:35:23.124+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /opt/***/scripts/bank_detail_script.py 2026-03-11']
+[2026-03-11T09:35:23.154+0000] {subprocess.py:86} INFO - Output:
+[2026-03-11T09:35:25.765+0000] {subprocess.py:93} INFO - /usr/local/bin/python3
+[2026-03-11T09:35:25.787+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-11T09:35:25.787+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1890, in _execute_context
+[2026-03-11T09:35:25.788+0000] {subprocess.py:93} INFO -     self.dialect.do_executemany(
+[2026-03-11T09:35:25.788+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/dialects/mysql/mysqldb.py", line 183, in do_executemany
+[2026-03-11T09:35:25.789+0000] {subprocess.py:93} INFO -     rowcount = cursor.executemany(statement, parameters)
+[2026-03-11T09:35:25.789+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 182, in executemany
+[2026-03-11T09:35:25.790+0000] {subprocess.py:93} INFO -     return self._do_execute_many(
+[2026-03-11T09:35:25.790+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 220, in _do_execute_many
+[2026-03-11T09:35:25.790+0000] {subprocess.py:93} INFO -     rows += self.execute(sql + postfix)
+[2026-03-11T09:35:25.791+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 153, in execute
+[2026-03-11T09:35:25.792+0000] {subprocess.py:93} INFO -     result = self._query(query)
+[2026-03-11T09:35:25.792+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 322, in _query
+[2026-03-11T09:35:25.792+0000] {subprocess.py:93} INFO -     conn.query(q)
+[2026-03-11T09:35:25.793+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 575, in query
+[2026-03-11T09:35:25.793+0000] {subprocess.py:93} INFO -     self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+[2026-03-11T09:35:25.793+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 826, in _read_query_result
+[2026-03-11T09:35:25.794+0000] {subprocess.py:93} INFO -     result.read()
+[2026-03-11T09:35:25.794+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 1203, in read
+[2026-03-11T09:35:25.794+0000] {subprocess.py:93} INFO -     first_packet = self.connection._read_packet()
+[2026-03-11T09:35:25.794+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 782, in _read_packet
+[2026-03-11T09:35:25.795+0000] {subprocess.py:93} INFO -     packet.raise_for_error()
+[2026-03-11T09:35:25.801+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+[2026-03-11T09:35:25.802+0000] {subprocess.py:93} INFO -     err.raise_mysql_exception(self._data)
+[2026-03-11T09:35:25.802+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+[2026-03-11T09:35:25.803+0000] {subprocess.py:93} INFO -     raise errorclass(errno, errval)
+[2026-03-11T09:35:25.803+0000] {subprocess.py:93} INFO - pymysql.err.IntegrityError: (1062, "Duplicate entry 'CUS20260311_00001' for key 'customer.PRIMARY'")
+[2026-03-11T09:35:25.803+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:25.804+0000] {subprocess.py:93} INFO - The above exception was the direct cause of the following exception:
+[2026-03-11T09:35:25.804+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:25.804+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-11T09:35:25.804+0000] {subprocess.py:93} INFO -   File "/opt/***/scripts/load_customer.py", line 23, in <module>
+[2026-03-11T09:35:25.805+0000] {subprocess.py:93} INFO -     df.to_sql("customer", engine, if_exists="append", index=False)
+[2026-03-11T09:35:25.805+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/core/generic.py", line 2878, in to_sql
+[2026-03-11T09:35:25.806+0000] {subprocess.py:93} INFO -     return sql.to_sql(
+[2026-03-11T09:35:25.806+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 769, in to_sql
+[2026-03-11T09:35:25.806+0000] {subprocess.py:93} INFO -     return pandas_sql.to_sql(
+[2026-03-11T09:35:25.807+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1920, in to_sql
+[2026-03-11T09:35:25.807+0000] {subprocess.py:93} INFO -     total_inserted = sql_engine.insert_records(
+[2026-03-11T09:35:25.807+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1470, in insert_records
+[2026-03-11T09:35:25.809+0000] {subprocess.py:93} INFO -     raise err
+[2026-03-11T09:35:25.810+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1461, in insert_records
+[2026-03-11T09:35:25.810+0000] {subprocess.py:93} INFO -     return table.insert(chunksize=chunksize, method=method)
+[2026-03-11T09:35:25.810+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1023, in insert
+[2026-03-11T09:35:25.811+0000] {subprocess.py:93} INFO -     num_inserted = exec_insert(conn, keys, chunk_iter)
+[2026-03-11T09:35:25.811+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 929, in _execute_insert
+[2026-03-11T09:35:25.811+0000] {subprocess.py:93} INFO -     result = conn.execute(self.table.insert(), data)
+[2026-03-11T09:35:25.813+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1385, in execute
+[2026-03-11T09:35:25.816+0000] {subprocess.py:93} INFO -     return meth(self, multiparams, params, _EMPTY_EXECUTION_OPTS)
+[2026-03-11T09:35:25.817+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/sql/elements.py", line 334, in _execute_on_connection
+[2026-03-11T09:35:25.821+0000] {subprocess.py:93} INFO -     return connection._execute_clauseelement(
+[2026-03-11T09:35:25.822+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1577, in _execute_clauseelement
+[2026-03-11T09:35:25.822+0000] {subprocess.py:93} INFO -     ret = self._execute_context(
+[2026-03-11T09:35:25.823+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1953, in _execute_context
+[2026-03-11T09:35:25.823+0000] {subprocess.py:93} INFO -     self._handle_dbapi_exception(
+[2026-03-11T09:35:25.824+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 2134, in _handle_dbapi_exception
+[2026-03-11T09:35:25.824+0000] {subprocess.py:93} INFO -     util.raise_(
+[2026-03-11T09:35:25.824+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+[2026-03-11T09:35:25.825+0000] {subprocess.py:93} INFO -     raise exception
+[2026-03-11T09:35:25.825+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1890, in _execute_context
+[2026-03-11T09:35:25.825+0000] {subprocess.py:93} INFO -     self.dialect.do_executemany(
+[2026-03-11T09:35:25.826+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/dialects/mysql/mysqldb.py", line 183, in do_executemany
+[2026-03-11T09:35:25.829+0000] {subprocess.py:93} INFO -     rowcount = cursor.executemany(statement, parameters)
+[2026-03-11T09:35:25.830+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 182, in executemany
+[2026-03-11T09:35:25.831+0000] {subprocess.py:93} INFO -     return self._do_execute_many(
+[2026-03-11T09:35:25.833+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 220, in _do_execute_many
+[2026-03-11T09:35:25.837+0000] {subprocess.py:93} INFO -     rows += self.execute(sql + postfix)
+[2026-03-11T09:35:25.838+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 153, in execute
+[2026-03-11T09:35:25.838+0000] {subprocess.py:93} INFO -     result = self._query(query)
+[2026-03-11T09:35:25.839+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 322, in _query
+[2026-03-11T09:35:25.839+0000] {subprocess.py:93} INFO -     conn.query(q)
+[2026-03-11T09:35:25.839+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 575, in query
+[2026-03-11T09:35:25.841+0000] {subprocess.py:93} INFO -     self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+[2026-03-11T09:35:25.842+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 826, in _read_query_result
+[2026-03-11T09:35:25.842+0000] {subprocess.py:93} INFO -     result.read()
+[2026-03-11T09:35:25.845+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 1203, in read
+[2026-03-11T09:35:25.846+0000] {subprocess.py:93} INFO -     first_packet = self.connection._read_packet()
+[2026-03-11T09:35:25.847+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 782, in _read_packet
+[2026-03-11T09:35:25.847+0000] {subprocess.py:93} INFO -     packet.raise_for_error()
+[2026-03-11T09:35:25.849+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+[2026-03-11T09:35:25.850+0000] {subprocess.py:93} INFO -     err.raise_mysql_exception(self._data)
+[2026-03-11T09:35:25.853+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+[2026-03-11T09:35:25.854+0000] {subprocess.py:93} INFO -     raise errorclass(errno, errval)
+[2026-03-11T09:35:25.854+0000] {subprocess.py:93} INFO - sqlalchemy.exc.IntegrityError: (pymysql.err.IntegrityError) (1062, "Duplicate entry 'CUS20260311_00001' for key 'customer.PRIMARY'")
+[2026-03-11T09:35:25.857+0000] {subprocess.py:93} INFO - [SQL: INSERT INTO customer (customer_id, name, dob, phone, email, address, create_tsp) VALUES (%(customer_id)s, %(name)s, %(dob)s, %(phone)s, %(email)s, %(address)s, %(create_tsp)s)]
+[2026-03-11T09:35:25.858+0000] {subprocess.py:93} INFO - [parameters: ({'customer_id': 'CUS20260311_00001', 'name': 'Aarnav Patla', 'dob': '1991-11-12', 'phone': 1771180163, 'email': 'aarnav.patla111@bank.com', 'address': 'Panipat', 'create_tsp': '2026-03-11 09:35:15'}, {'customer_id': 'CUS20260311_00002', 'name': 'Jeet Mander', 'dob': '1994-08-09', 'phone': 7716258650, 'email': 'jeet.mander211@bank.com', 'address': 'Kottayam', 'create_tsp': '2026-03-11 09:35:15'}, {'customer_id': 'CUS20260311_00003', 'name': 'Lakshmi Samra', 'dob': '1988-10-03', 'phone': 9343456609, 'email': 'lakshmi.samra311@bank.com', 'address': 'Bijapur', 'create_tsp': '2026-03-11 09:35:15'}, {'customer_id': 'CUS20260311_00004', 'name': 'Inaya Saraf', 'dob': '1971-08-11', 'phone': 2167297488, 'email': 'inaya.saraf411@bank.com', 'address': 'Hubli–Dharwad', 'create_tsp': '2026-03-11 09:35:15'}, {'customer_id': 'CUS20260311_00005', 'name': 'Lohit Sura', 'dob': '1984-11-10', 'phone': 951300897, 'email': 'lohit.sura511@bank.com', 'address': 'Bhopal', 'create_tsp': '2026-03-11 09:35:15'}, {'customer_id': 'CUS20260311_00006', 'name': 'Advaith Kurian', 'dob': '1989-11-22', 'phone': 3758313562, 'email': 'advaith.kurian611@bank.com', 'address': 'Hajipur', 'create_tsp': '2026-03-11 09:35:15'}, {'customer_id': 'CUS20260311_00007', 'name': 'Teerth Sule', 'dob': '2005-01-14', 'phone': 8646343625, 'email': 'teerth.sule711@bank.com', 'address': 'Yamunanagar', 'create_tsp': '2026-03-11 09:35:15'}, {'customer_id': 'CUS20260311_00008', 'name': 'Anvi Mangal', 'dob': '1977-02-26', 'phone': 5710803293, 'email': 'anvi.mangal811@bank.com', 'address': 'Dhule', 'create_tsp': '2026-03-11 09:35:15'}  ... displaying 10 of 45 total bound parameter sets ...  {'customer_id': 'CUS20260311_00044', 'name': 'Girindra Gill', 'dob': '1975-12-04', 'phone': 3035898687, 'email': 'girindra.gill4411@bank.com', 'address': 'Karawal Nagar', 'create_tsp': '2026-03-11 09:35:15'}, {'customer_id': 'CUS20260311_00045', 'name': 'Riya Uppal', 'dob': '1978-10-13', 'phone': 7035078712, 'email': 'riya.uppal4511@bank.com', 'address': 'Meerut', 'create_tsp': '2026-03-11 09:35:15'})]
+[2026-03-11T09:35:25.859+0000] {subprocess.py:93} INFO - (Background on this error at: https://sqlalche.me/e/14/gkpj)
+[2026-03-11T09:35:27.401+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-11T09:35:27.405+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1890, in _execute_context
+[2026-03-11T09:35:27.406+0000] {subprocess.py:93} INFO -     self.dialect.do_executemany(
+[2026-03-11T09:35:27.409+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/dialects/mysql/mysqldb.py", line 183, in do_executemany
+[2026-03-11T09:35:27.410+0000] {subprocess.py:93} INFO -     rowcount = cursor.executemany(statement, parameters)
+[2026-03-11T09:35:27.410+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 182, in executemany
+[2026-03-11T09:35:27.411+0000] {subprocess.py:93} INFO -     return self._do_execute_many(
+[2026-03-11T09:35:27.411+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 220, in _do_execute_many
+[2026-03-11T09:35:27.411+0000] {subprocess.py:93} INFO -     rows += self.execute(sql + postfix)
+[2026-03-11T09:35:27.412+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 153, in execute
+[2026-03-11T09:35:27.412+0000] {subprocess.py:93} INFO -     result = self._query(query)
+[2026-03-11T09:35:27.412+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 322, in _query
+[2026-03-11T09:35:27.412+0000] {subprocess.py:93} INFO -     conn.query(q)
+[2026-03-11T09:35:27.413+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 575, in query
+[2026-03-11T09:35:27.413+0000] {subprocess.py:93} INFO -     self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+[2026-03-11T09:35:27.413+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 826, in _read_query_result
+[2026-03-11T09:35:27.414+0000] {subprocess.py:93} INFO -     result.read()
+[2026-03-11T09:35:27.417+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 1203, in read
+[2026-03-11T09:35:27.418+0000] {subprocess.py:93} INFO -     first_packet = self.connection._read_packet()
+[2026-03-11T09:35:27.418+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 782, in _read_packet
+[2026-03-11T09:35:27.419+0000] {subprocess.py:93} INFO -     packet.raise_for_error()
+[2026-03-11T09:35:27.420+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+[2026-03-11T09:35:27.421+0000] {subprocess.py:93} INFO -     err.raise_mysql_exception(self._data)
+[2026-03-11T09:35:27.425+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+[2026-03-11T09:35:27.426+0000] {subprocess.py:93} INFO -     raise errorclass(errno, errval)
+[2026-03-11T09:35:27.426+0000] {subprocess.py:93} INFO - pymysql.err.IntegrityError: (1062, "Duplicate entry 'ACC20260311_00001' for key 'account.PRIMARY'")
+[2026-03-11T09:35:27.427+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:27.427+0000] {subprocess.py:93} INFO - The above exception was the direct cause of the following exception:
+[2026-03-11T09:35:27.427+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:27.428+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-11T09:35:27.428+0000] {subprocess.py:93} INFO -   File "/opt/***/scripts/load_account.py", line 26, in <module>
+[2026-03-11T09:35:27.428+0000] {subprocess.py:93} INFO -     df.to_sql("account", engine, if_exists="append", index=False)
+[2026-03-11T09:35:27.429+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/core/generic.py", line 2878, in to_sql
+[2026-03-11T09:35:27.429+0000] {subprocess.py:93} INFO -     return sql.to_sql(
+[2026-03-11T09:35:27.430+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 769, in to_sql
+[2026-03-11T09:35:27.430+0000] {subprocess.py:93} INFO -     return pandas_sql.to_sql(
+[2026-03-11T09:35:27.430+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1920, in to_sql
+[2026-03-11T09:35:27.431+0000] {subprocess.py:93} INFO -     total_inserted = sql_engine.insert_records(
+[2026-03-11T09:35:27.433+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1470, in insert_records
+[2026-03-11T09:35:27.434+0000] {subprocess.py:93} INFO -     raise err
+[2026-03-11T09:35:27.434+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1461, in insert_records
+[2026-03-11T09:35:27.435+0000] {subprocess.py:93} INFO -     return table.insert(chunksize=chunksize, method=method)
+[2026-03-11T09:35:27.435+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1023, in insert
+[2026-03-11T09:35:27.435+0000] {subprocess.py:93} INFO -     num_inserted = exec_insert(conn, keys, chunk_iter)
+[2026-03-11T09:35:27.436+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 929, in _execute_insert
+[2026-03-11T09:35:27.436+0000] {subprocess.py:93} INFO -     result = conn.execute(self.table.insert(), data)
+[2026-03-11T09:35:27.441+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1385, in execute
+[2026-03-11T09:35:27.442+0000] {subprocess.py:93} INFO -     return meth(self, multiparams, params, _EMPTY_EXECUTION_OPTS)
+[2026-03-11T09:35:27.442+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/sql/elements.py", line 334, in _execute_on_connection
+[2026-03-11T09:35:27.443+0000] {subprocess.py:93} INFO -     return connection._execute_clauseelement(
+[2026-03-11T09:35:27.443+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1577, in _execute_clauseelement
+[2026-03-11T09:35:27.443+0000] {subprocess.py:93} INFO -     ret = self._execute_context(
+[2026-03-11T09:35:27.444+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1953, in _execute_context
+[2026-03-11T09:35:27.444+0000] {subprocess.py:93} INFO -     self._handle_dbapi_exception(
+[2026-03-11T09:35:27.449+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 2134, in _handle_dbapi_exception
+[2026-03-11T09:35:27.450+0000] {subprocess.py:93} INFO -     util.raise_(
+[2026-03-11T09:35:27.450+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+[2026-03-11T09:35:27.451+0000] {subprocess.py:93} INFO -     raise exception
+[2026-03-11T09:35:27.451+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1890, in _execute_context
+[2026-03-11T09:35:27.451+0000] {subprocess.py:93} INFO -     self.dialect.do_executemany(
+[2026-03-11T09:35:27.452+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/dialects/mysql/mysqldb.py", line 183, in do_executemany
+[2026-03-11T09:35:27.453+0000] {subprocess.py:93} INFO -     rowcount = cursor.executemany(statement, parameters)
+[2026-03-11T09:35:27.453+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 182, in executemany
+[2026-03-11T09:35:27.453+0000] {subprocess.py:93} INFO -     return self._do_execute_many(
+[2026-03-11T09:35:27.454+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 220, in _do_execute_many
+[2026-03-11T09:35:27.454+0000] {subprocess.py:93} INFO -     rows += self.execute(sql + postfix)
+[2026-03-11T09:35:27.456+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 153, in execute
+[2026-03-11T09:35:27.456+0000] {subprocess.py:93} INFO -     result = self._query(query)
+[2026-03-11T09:35:27.456+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 322, in _query
+[2026-03-11T09:35:27.461+0000] {subprocess.py:93} INFO -     conn.query(q)
+[2026-03-11T09:35:27.462+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 575, in query
+[2026-03-11T09:35:27.462+0000] {subprocess.py:93} INFO -     self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+[2026-03-11T09:35:27.463+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 826, in _read_query_result
+[2026-03-11T09:35:27.463+0000] {subprocess.py:93} INFO -     result.read()
+[2026-03-11T09:35:27.463+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 1203, in read
+[2026-03-11T09:35:27.464+0000] {subprocess.py:93} INFO -     first_packet = self.connection._read_packet()
+[2026-03-11T09:35:27.464+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 782, in _read_packet
+[2026-03-11T09:35:27.464+0000] {subprocess.py:93} INFO -     packet.raise_for_error()
+[2026-03-11T09:35:27.465+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+[2026-03-11T09:35:27.465+0000] {subprocess.py:93} INFO -     err.raise_mysql_exception(self._data)
+[2026-03-11T09:35:27.466+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+[2026-03-11T09:35:27.467+0000] {subprocess.py:93} INFO -     raise errorclass(errno, errval)
+[2026-03-11T09:35:27.467+0000] {subprocess.py:93} INFO - sqlalchemy.exc.IntegrityError: (pymysql.err.IntegrityError) (1062, "Duplicate entry 'ACC20260311_00001' for key 'account.PRIMARY'")
+[2026-03-11T09:35:27.467+0000] {subprocess.py:93} INFO - [SQL: INSERT INTO account (account_id, customer_id, account_number, branch_id, account_type, create_tsp) VALUES (%(account_id)s, %(customer_id)s, %(account_number)s, %(branch_id)s, %(account_type)s, %(create_tsp)s)]
+[2026-03-11T09:35:27.467+0000] {subprocess.py:93} INFO - [parameters: ({'account_id': 'ACC20260311_00001', 'customer_id': 'CUS20260311_00001', 'account_number': 5601344017, 'branch_id': 'BR101', 'account_type': 'Savings', 'create_tsp': '2026-03-11 09:35:15'}, {'account_id': 'ACC20260311_00002', 'customer_id': 'CUS20260311_00002', 'account_number': 4703794157, 'branch_id': 'BR102', 'account_type': 'Current', 'create_tsp': '2026-03-11 09:35:15'}, {'account_id': 'ACC20260311_00003', 'customer_id': 'CUS20260311_00003', 'account_number': 8811200033, 'branch_id': 'BR102', 'account_type': 'Savings', 'create_tsp': '2026-03-11 09:35:15'}, {'account_id': 'ACC20260311_00004', 'customer_id': 'CUS20260311_00004', 'account_number': 9329349834, 'branch_id': 'BR104', 'account_type': 'Current', 'create_tsp': '2026-03-11 09:35:15'}, {'account_id': 'ACC20260311_00005', 'customer_id': 'CUS20260311_00005', 'account_number': 6911383437, 'branch_id': 'BR102', 'account_type': 'Savings', 'create_tsp': '2026-03-11 09:35:15'}, {'account_id': 'ACC20260311_00006', 'customer_id': 'CUS20260311_00006', 'account_number': 2397598068, 'branch_id': 'BR105', 'account_type': 'Savings', 'create_tsp': '2026-03-11 09:35:15'}, {'account_id': 'ACC20260311_00007', 'customer_id': 'CUS20260311_00007', 'account_number': 3737174425, 'branch_id': 'BR106', 'account_type': 'Savings', 'create_tsp': '2026-03-11 09:35:15'}, {'account_id': 'ACC20260311_00008', 'customer_id': 'CUS20260311_00008', 'account_number': 4495296164, 'branch_id': 'BR108', 'account_type': 'Current', 'create_tsp': '2026-03-11 09:35:15'}  ... displaying 10 of 45 total bound parameter sets ...  {'account_id': 'ACC20260311_00044', 'customer_id': 'CUS20260311_00044', 'account_number': 3141065529, 'branch_id': 'BR103', 'account_type': 'Savings', 'create_tsp': '2026-03-11 09:35:15'}, {'account_id': 'ACC20260311_00045', 'customer_id': 'CUS20260311_00045', 'account_number': 4448083104, 'branch_id': 'BR106', 'account_type': 'Savings', 'create_tsp': '2026-03-11 09:35:15'})]
+[2026-03-11T09:35:27.468+0000] {subprocess.py:93} INFO - (Background on this error at: https://sqlalche.me/e/14/gkpj)
+[2026-03-11T09:35:29.038+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-11T09:35:29.045+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1890, in _execute_context
+[2026-03-11T09:35:29.046+0000] {subprocess.py:93} INFO -     self.dialect.do_executemany(
+[2026-03-11T09:35:29.047+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/dialects/mysql/mysqldb.py", line 183, in do_executemany
+[2026-03-11T09:35:29.049+0000] {subprocess.py:93} INFO -     rowcount = cursor.executemany(statement, parameters)
+[2026-03-11T09:35:29.050+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 182, in executemany
+[2026-03-11T09:35:29.050+0000] {subprocess.py:93} INFO -     return self._do_execute_many(
+[2026-03-11T09:35:29.051+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 220, in _do_execute_many
+[2026-03-11T09:35:29.051+0000] {subprocess.py:93} INFO -     rows += self.execute(sql + postfix)
+[2026-03-11T09:35:29.057+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 153, in execute
+[2026-03-11T09:35:29.058+0000] {subprocess.py:93} INFO -     result = self._query(query)
+[2026-03-11T09:35:29.062+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 322, in _query
+[2026-03-11T09:35:29.063+0000] {subprocess.py:93} INFO -     conn.query(q)
+[2026-03-11T09:35:29.064+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 575, in query
+[2026-03-11T09:35:29.065+0000] {subprocess.py:93} INFO -     self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+[2026-03-11T09:35:29.073+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 826, in _read_query_result
+[2026-03-11T09:35:29.074+0000] {subprocess.py:93} INFO -     result.read()
+[2026-03-11T09:35:29.074+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 1203, in read
+[2026-03-11T09:35:29.075+0000] {subprocess.py:93} INFO -     first_packet = self.connection._read_packet()
+[2026-03-11T09:35:29.075+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 782, in _read_packet
+[2026-03-11T09:35:29.075+0000] {subprocess.py:93} INFO -     packet.raise_for_error()
+[2026-03-11T09:35:29.081+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+[2026-03-11T09:35:29.082+0000] {subprocess.py:93} INFO -     err.raise_mysql_exception(self._data)
+[2026-03-11T09:35:29.083+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+[2026-03-11T09:35:29.083+0000] {subprocess.py:93} INFO -     raise errorclass(errno, errval)
+[2026-03-11T09:35:29.084+0000] {subprocess.py:93} INFO - pymysql.err.IntegrityError: (1062, "Duplicate entry 'TNX20260311_0000001' for key 'transactions.PRIMARY'")
+[2026-03-11T09:35:29.085+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:29.085+0000] {subprocess.py:93} INFO - The above exception was the direct cause of the following exception:
+[2026-03-11T09:35:29.086+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:29.086+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-11T09:35:29.089+0000] {subprocess.py:93} INFO -   File "/opt/***/scripts/load_transaction.py", line 33, in <module>
+[2026-03-11T09:35:29.090+0000] {subprocess.py:93} INFO -     df.to_sql("transactions", engine, if_exists="append", index=False)
+[2026-03-11T09:35:29.090+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/core/generic.py", line 2878, in to_sql
+[2026-03-11T09:35:29.091+0000] {subprocess.py:93} INFO -     return sql.to_sql(
+[2026-03-11T09:35:29.091+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 769, in to_sql
+[2026-03-11T09:35:29.091+0000] {subprocess.py:93} INFO -     return pandas_sql.to_sql(
+[2026-03-11T09:35:29.092+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1920, in to_sql
+[2026-03-11T09:35:29.092+0000] {subprocess.py:93} INFO -     total_inserted = sql_engine.insert_records(
+[2026-03-11T09:35:29.096+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1470, in insert_records
+[2026-03-11T09:35:29.102+0000] {subprocess.py:93} INFO -     raise err
+[2026-03-11T09:35:29.103+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1461, in insert_records
+[2026-03-11T09:35:29.104+0000] {subprocess.py:93} INFO -     return table.insert(chunksize=chunksize, method=method)
+[2026-03-11T09:35:29.104+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1023, in insert
+[2026-03-11T09:35:29.104+0000] {subprocess.py:93} INFO -     num_inserted = exec_insert(conn, keys, chunk_iter)
+[2026-03-11T09:35:29.104+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 929, in _execute_insert
+[2026-03-11T09:35:29.113+0000] {subprocess.py:93} INFO -     result = conn.execute(self.table.insert(), data)
+[2026-03-11T09:35:29.116+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1385, in execute
+[2026-03-11T09:35:29.117+0000] {subprocess.py:93} INFO -     return meth(self, multiparams, params, _EMPTY_EXECUTION_OPTS)
+[2026-03-11T09:35:29.119+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/sql/elements.py", line 334, in _execute_on_connection
+[2026-03-11T09:35:29.120+0000] {subprocess.py:93} INFO -     return connection._execute_clauseelement(
+[2026-03-11T09:35:29.120+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1577, in _execute_clauseelement
+[2026-03-11T09:35:29.121+0000] {subprocess.py:93} INFO -     ret = self._execute_context(
+[2026-03-11T09:35:29.121+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1953, in _execute_context
+[2026-03-11T09:35:29.121+0000] {subprocess.py:93} INFO -     self._handle_dbapi_exception(
+[2026-03-11T09:35:28.766+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 2134, in _handle_dbapi_exception
+[2026-03-11T09:35:28.767+0000] {subprocess.py:93} INFO -     util.raise_(
+[2026-03-11T09:35:28.768+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+[2026-03-11T09:35:28.768+0000] {subprocess.py:93} INFO -     raise exception
+[2026-03-11T09:35:28.768+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1890, in _execute_context
+[2026-03-11T09:35:28.778+0000] {subprocess.py:93} INFO -     self.dialect.do_executemany(
+[2026-03-11T09:35:28.779+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/dialects/mysql/mysqldb.py", line 183, in do_executemany
+[2026-03-11T09:35:28.780+0000] {subprocess.py:93} INFO -     rowcount = cursor.executemany(statement, parameters)
+[2026-03-11T09:35:28.780+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 182, in executemany
+[2026-03-11T09:35:28.781+0000] {subprocess.py:93} INFO -     return self._do_execute_many(
+[2026-03-11T09:35:28.782+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 220, in _do_execute_many
+[2026-03-11T09:35:28.783+0000] {subprocess.py:93} INFO -     rows += self.execute(sql + postfix)
+[2026-03-11T09:35:28.783+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 153, in execute
+[2026-03-11T09:35:28.784+0000] {subprocess.py:93} INFO -     result = self._query(query)
+[2026-03-11T09:35:28.787+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 322, in _query
+[2026-03-11T09:35:28.792+0000] {subprocess.py:93} INFO -     conn.query(q)
+[2026-03-11T09:35:28.792+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 575, in query
+[2026-03-11T09:35:28.793+0000] {subprocess.py:93} INFO -     self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+[2026-03-11T09:35:28.794+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 826, in _read_query_result
+[2026-03-11T09:35:28.798+0000] {subprocess.py:93} INFO -     result.read()
+[2026-03-11T09:35:28.799+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 1203, in read
+[2026-03-11T09:35:28.801+0000] {subprocess.py:93} INFO -     first_packet = self.connection._read_packet()
+[2026-03-11T09:35:28.801+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 782, in _read_packet
+[2026-03-11T09:35:28.803+0000] {subprocess.py:93} INFO -     packet.raise_for_error()
+[2026-03-11T09:35:28.810+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+[2026-03-11T09:35:28.816+0000] {subprocess.py:93} INFO -     err.raise_mysql_exception(self._data)
+[2026-03-11T09:35:28.817+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+[2026-03-11T09:35:28.825+0000] {subprocess.py:93} INFO -     raise errorclass(errno, errval)
+[2026-03-11T09:35:28.826+0000] {subprocess.py:93} INFO - sqlalchemy.exc.IntegrityError: (pymysql.err.IntegrityError) (1062, "Duplicate entry 'TNX20260311_0000001' for key 'transactions.PRIMARY'")
+[2026-03-11T09:35:28.826+0000] {subprocess.py:93} INFO - [SQL: INSERT INTO transactions (transaction_id, account_id, customer_id, txn_date, txn_amount, transaction_type, create_tsp) VALUES (%(transaction_id)s, %(account_id)s, %(customer_id)s, %(txn_date)s, %(txn_amount)s, %(transaction_type)s, %(create_tsp)s)]
+[2026-03-11T09:35:28.827+0000] {subprocess.py:93} INFO - [parameters: ({'transaction_id': 'TNX20260311_0000001', 'account_id': 'ACC20260311_00001', 'customer_id': 'CUS20260311_00001', 'txn_date': '2026-03-11', 'txn_amount': 2343.5, 'transaction_type': 'Credit', 'create_tsp': '2026-03-11 09:35:15'}, {'transaction_id': 'TNX20260311_0000002', 'account_id': 'ACC20260311_00001', 'customer_id': 'CUS20260311_00001', 'txn_date': '2026-03-11', 'txn_amount': 38019.97, 'transaction_type': 'Debit', 'create_tsp': '2026-03-11 09:35:15'}, {'transaction_id': 'TNX20260311_0000003', 'account_id': 'ACC20260311_00001', 'customer_id': 'CUS20260311_00001', 'txn_date': '2026-02-19', 'txn_amount': 41821.96, 'transaction_type': 'Debit', 'create_tsp': '2026-03-11 09:35:15'}, {'transaction_id': 'TNX20260311_0000004', 'account_id': 'ACC20260311_00001', 'customer_id': 'CUS20260311_00001', 'txn_date': '2026-03-06', 'txn_amount': 42338.57, 'transaction_type': 'Debit', 'create_tsp': '2026-03-11 09:35:15'}, {'transaction_id': 'TNX20260311_0000005', 'account_id': 'ACC20260311_00001', 'customer_id': 'CUS20260311_00001', 'txn_date': '2026-03-11', 'txn_amount': 39477.12, 'transaction_type': 'Debit', 'create_tsp': '2026-03-11 09:35:15'}, {'transaction_id': 'TNX20260311_0000006', 'account_id': 'ACC20260311_00001', 'customer_id': 'CUS20260311_00001', 'txn_date': '2026-03-11', 'txn_amount': 31019.35, 'transaction_type': 'Debit', 'create_tsp': '2026-03-11 09:35:15'}, {'transaction_id': 'TNX20260311_0000007', 'account_id': 'ACC20260311_00002', 'customer_id': 'CUS20260311_00002', 'txn_date': '2026-03-11', 'txn_amount': 31469.79, 'transaction_type': 'Credit', 'create_tsp': '2026-03-11 09:35:15'}, {'transaction_id': 'TNX20260311_0000008', 'account_id': 'ACC20260311_00002', 'customer_id': 'CUS20260311_00002', 'txn_date': '2026-03-11', 'txn_amount': 18512.63, 'transaction_type': 'Credit', 'create_tsp': '2026-03-11 09:35:15'}  ... displaying 10 of 270 total bound parameter sets ...  {'transaction_id': 'TNX20260311_0000269', 'account_id': 'ACC20260311_00045', 'customer_id': 'CUS20260311_00045', 'txn_date': '2026-03-11', 'txn_amount': 14364.15, 'transaction_type': 'Credit', 'create_tsp': '2026-03-11 09:35:15'}, {'transaction_id': 'TNX20260311_0000270', 'account_id': 'ACC20260311_00045', 'customer_id': 'CUS20260311_00045', 'txn_date': '2026-03-11', 'txn_amount': 42830.21, 'transaction_type': 'Credit', 'create_tsp': '2026-03-11 09:35:15'})]
+[2026-03-11T09:35:28.827+0000] {subprocess.py:93} INFO - (Background on this error at: https://sqlalche.me/e/14/gkpj)
+[2026-03-11T09:35:31.557+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-11T09:35:31.653+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1890, in _execute_context
+[2026-03-11T09:35:31.687+0000] {subprocess.py:93} INFO -     self.dialect.do_executemany(
+[2026-03-11T09:35:31.737+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/dialects/mysql/mysqldb.py", line 183, in do_executemany
+[2026-03-11T09:35:31.805+0000] {subprocess.py:93} INFO -     rowcount = cursor.executemany(statement, parameters)
+[2026-03-11T09:35:31.839+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 182, in executemany
+[2026-03-11T09:35:31.893+0000] {subprocess.py:93} INFO -     return self._do_execute_many(
+[2026-03-11T09:35:31.977+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 220, in _do_execute_many
+[2026-03-11T09:35:32.023+0000] {subprocess.py:93} INFO -     rows += self.execute(sql + postfix)
+[2026-03-11T09:35:32.090+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 153, in execute
+[2026-03-11T09:35:32.107+0000] {subprocess.py:93} INFO -     result = self._query(query)
+[2026-03-11T09:35:32.165+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 322, in _query
+[2026-03-11T09:35:32.213+0000] {subprocess.py:93} INFO -     conn.query(q)
+[2026-03-11T09:35:32.263+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 575, in query
+[2026-03-11T09:35:32.366+0000] {subprocess.py:93} INFO -     self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+[2026-03-11T09:35:32.401+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 826, in _read_query_result
+[2026-03-11T09:35:32.469+0000] {subprocess.py:93} INFO -     result.read()
+[2026-03-11T09:35:32.627+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 1203, in read
+[2026-03-11T09:35:32.648+0000] {subprocess.py:93} INFO -     first_packet = self.connection._read_packet()
+[2026-03-11T09:35:32.716+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 782, in _read_packet
+[2026-03-11T09:35:32.757+0000] {subprocess.py:93} INFO -     packet.raise_for_error()
+[2026-03-11T09:35:32.800+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+[2026-03-11T09:35:32.816+0000] {subprocess.py:93} INFO -     err.raise_mysql_exception(self._data)
+[2026-03-11T09:35:32.834+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+[2026-03-11T09:35:32.849+0000] {subprocess.py:93} INFO -     raise errorclass(errno, errval)
+[2026-03-11T09:35:32.853+0000] {subprocess.py:93} INFO - pymysql.err.IntegrityError: (1062, "Duplicate entry 'LOAN20260311_0001' for key 'loan.PRIMARY'")
+[2026-03-11T09:35:32.868+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:32.869+0000] {subprocess.py:93} INFO - The above exception was the direct cause of the following exception:
+[2026-03-11T09:35:32.882+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:32.899+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-11T09:35:33.100+0000] {subprocess.py:93} INFO -   File "/opt/***/scripts/load_loan.py", line 41, in <module>
+[2026-03-11T09:35:33.142+0000] {subprocess.py:93} INFO -     df.to_sql("loan", engine, if_exists="append", index=False)
+[2026-03-11T09:35:33.193+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/core/generic.py", line 2878, in to_sql
+[2026-03-11T09:35:33.428+0000] {subprocess.py:93} INFO -     return sql.to_sql(
+[2026-03-11T09:35:33.441+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 769, in to_sql
+[2026-03-11T09:35:33.445+0000] {subprocess.py:93} INFO -     return pandas_sql.to_sql(
+[2026-03-11T09:35:33.446+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1920, in to_sql
+[2026-03-11T09:35:33.449+0000] {subprocess.py:93} INFO -     total_inserted = sql_engine.insert_records(
+[2026-03-11T09:35:33.463+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1470, in insert_records
+[2026-03-11T09:35:33.485+0000] {subprocess.py:93} INFO -     raise err
+[2026-03-11T09:35:33.515+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1461, in insert_records
+[2026-03-11T09:35:33.532+0000] {subprocess.py:93} INFO -     return table.insert(chunksize=chunksize, method=method)
+[2026-03-11T09:35:33.547+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 1023, in insert
+[2026-03-11T09:35:33.552+0000] {subprocess.py:93} INFO -     num_inserted = exec_insert(conn, keys, chunk_iter)
+[2026-03-11T09:35:33.598+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pandas/io/sql.py", line 929, in _execute_insert
+[2026-03-11T09:35:33.615+0000] {subprocess.py:93} INFO -     result = conn.execute(self.table.insert(), data)
+[2026-03-11T09:35:33.649+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1385, in execute
+[2026-03-11T09:35:33.665+0000] {subprocess.py:93} INFO -     return meth(self, multiparams, params, _EMPTY_EXECUTION_OPTS)
+[2026-03-11T09:35:33.699+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/sql/elements.py", line 334, in _execute_on_connection
+[2026-03-11T09:35:33.751+0000] {subprocess.py:93} INFO -     return connection._execute_clauseelement(
+[2026-03-11T09:35:33.753+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1577, in _execute_clauseelement
+[2026-03-11T09:35:33.769+0000] {subprocess.py:93} INFO -     ret = self._execute_context(
+[2026-03-11T09:35:33.783+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1953, in _execute_context
+[2026-03-11T09:35:33.786+0000] {subprocess.py:93} INFO -     self._handle_dbapi_exception(
+[2026-03-11T09:35:33.833+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 2134, in _handle_dbapi_exception
+[2026-03-11T09:35:33.837+0000] {subprocess.py:93} INFO -     util.raise_(
+[2026-03-11T09:35:33.850+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+[2026-03-11T09:35:33.854+0000] {subprocess.py:93} INFO -     raise exception
+[2026-03-11T09:35:33.884+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/engine/base.py", line 1890, in _execute_context
+[2026-03-11T09:35:33.888+0000] {subprocess.py:93} INFO -     self.dialect.do_executemany(
+[2026-03-11T09:35:34.031+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/sqlalchemy/dialects/mysql/mysqldb.py", line 183, in do_executemany
+[2026-03-11T09:35:34.048+0000] {subprocess.py:93} INFO -     rowcount = cursor.executemany(statement, parameters)
+[2026-03-11T09:35:34.066+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 182, in executemany
+[2026-03-11T09:35:34.116+0000] {subprocess.py:93} INFO -     return self._do_execute_many(
+[2026-03-11T09:35:34.120+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 220, in _do_execute_many
+[2026-03-11T09:35:34.217+0000] {subprocess.py:93} INFO -     rows += self.execute(sql + postfix)
+[2026-03-11T09:35:34.234+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 153, in execute
+[2026-03-11T09:35:34.238+0000] {subprocess.py:93} INFO -     result = self._query(query)
+[2026-03-11T09:35:34.251+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/cursors.py", line 322, in _query
+[2026-03-11T09:35:34.289+0000] {subprocess.py:93} INFO -     conn.query(q)
+[2026-03-11T09:35:34.340+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 575, in query
+[2026-03-11T09:35:34.402+0000] {subprocess.py:93} INFO -     self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+[2026-03-11T09:35:34.540+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 826, in _read_query_result
+[2026-03-11T09:35:34.545+0000] {subprocess.py:93} INFO -     result.read()
+[2026-03-11T09:35:34.557+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 1203, in read
+[2026-03-11T09:35:34.570+0000] {subprocess.py:93} INFO -     first_packet = self.connection._read_packet()
+[2026-03-11T09:35:34.574+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/connections.py", line 782, in _read_packet
+[2026-03-11T09:35:34.620+0000] {subprocess.py:93} INFO -     packet.raise_for_error()
+[2026-03-11T09:35:34.657+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+[2026-03-11T09:35:34.687+0000] {subprocess.py:93} INFO -     err.raise_mysql_exception(self._data)
+[2026-03-11T09:35:34.703+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+[2026-03-11T09:35:34.725+0000] {subprocess.py:93} INFO -     raise errorclass(errno, errval)
+[2026-03-11T09:35:34.754+0000] {subprocess.py:93} INFO - sqlalchemy.exc.IntegrityError: (pymysql.err.IntegrityError) (1062, "Duplicate entry 'LOAN20260311_0001' for key 'loan.PRIMARY'")
+[2026-03-11T09:35:34.788+0000] {subprocess.py:93} INFO - [SQL: INSERT INTO loan (loan_id, customer_id, loan_type, loan_amount, loan_date, status, created_at) VALUES (%(loan_id)s, %(customer_id)s, %(loan_type)s, %(loan_amount)s, %(loan_date)s, %(status)s, %(created_at)s)]
+[2026-03-11T09:35:34.792+0000] {subprocess.py:93} INFO - [parameters: ({'loan_id': 'LOAN20260311_0001', 'customer_id': 'CUS20260311_00026', 'loan_type': 'Home', 'loan_amount': 245514.41, 'loan_date': '2026-03-11', 'status': 'Approved', 'created_at': '2026-03-11 09:35:15'}, {'loan_id': 'LOAN20260311_0002', 'customer_id': 'CUS20260311_00045', 'loan_type': 'Personal', 'loan_amount': 838885.33, 'loan_date': '2026-03-11', 'status': 'Pending', 'created_at': '2026-03-11 09:35:15'}, {'loan_id': 'LOAN20260311_0003', 'customer_id': 'CUS20260311_00029', 'loan_type': 'Car', 'loan_amount': 175600.62, 'loan_date': '2026-02-03', 'status': 'Approved', 'created_at': '2026-03-11 09:35:15'}, {'loan_id': 'LOAN20260311_0004', 'customer_id': 'CUS20260311_00044', 'loan_type': 'Home', 'loan_amount': 400786.02, 'loan_date': '2026-02-27', 'status': 'Rejected', 'created_at': '2026-03-11 09:35:15'}, {'loan_id': 'LOAN20260311_0005', 'customer_id': 'CUS20260311_00021', 'loan_type': 'Personal', 'loan_amount': 669267.91, 'loan_date': '2026-03-11', 'status': 'Pending', 'created_at': '2026-03-11 09:35:15'}, {'loan_id': 'LOAN20260311_0006', 'customer_id': 'CUS20260311_00008', 'loan_type': 'Home', 'loan_amount': 173794.83, 'loan_date': '2026-03-11', 'status': 'Rejected', 'created_at': '2026-03-11 09:35:15'}, {'loan_id': 'LOAN20260311_0007', 'customer_id': 'CUS20260311_00013', 'loan_type': 'Car', 'loan_amount': 420077.64, 'loan_date': '2026-03-11', 'status': 'Pending', 'created_at': '2026-03-11 09:35:15'}, {'loan_id': 'LOAN20260311_0008', 'customer_id': 'CUS20260311_00032', 'loan_type': 'Car', 'loan_amount': 670895.03, 'loan_date': '2026-03-11', 'status': 'Rejected', 'created_at': '2026-03-11 09:35:15'}  ... displaying 10 of 19 total bound parameter sets ...  {'loan_id': 'LOAN20260311_0018', 'customer_id': 'CUS20260311_00042', 'loan_type': 'Car', 'loan_amount': 126147.36, 'loan_date': '2026-02-14', 'status': 'Rejected', 'created_at': '2026-03-11 09:35:15'}, {'loan_id': 'LOAN20260311_0019', 'customer_id': 'CUS20260311_00015', 'loan_type': 'Personal', 'loan_amount': 709061.32, 'loan_date': '2026-03-01', 'status': 'Approved', 'created_at': '2026-03-11 09:35:15'})]
+[2026-03-11T09:35:34.823+0000] {subprocess.py:93} INFO - (Background on this error at: https://sqlalche.me/e/14/gkpj)
+[2026-03-11T09:35:35.434+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:35.438+0000] {subprocess.py:93} INFO - Found 4 file(s) to process...
+[2026-03-11T09:35:35.453+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:35.458+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:35.517+0000] {subprocess.py:93} INFO - ----------------------------------
+[2026-03-11T09:35:35.617+0000] {subprocess.py:93} INFO - Processing file: customer_details_20260311_093515.csv
+[2026-03-11T09:35:35.621+0000] {subprocess.py:93} INFO - Matched key: customer_details
+[2026-03-11T09:35:35.697+0000] {subprocess.py:93} INFO - Using script: load_customer.py
+[2026-03-11T09:35:35.706+0000] {subprocess.py:93} INFO - ----------------------------------
+[2026-03-11T09:35:35.766+0000] {subprocess.py:93} INFO - FAILED: customer_details_20260311_093515.csv
+[2026-03-11T09:35:35.771+0000] {subprocess.py:93} INFO - Error: Command '['/usr/local/bin/python3', '/opt/***/scripts/load_customer.py', '/opt/***/data/incoming/customer_details_20260311_093515.csv']' returned non-zero exit status 1.
+[2026-03-11T09:35:35.773+0000] {subprocess.py:93} INFO - Moved to: /opt/***/data/error/20260311_093525_customer_details_20260311_093515.csv
+[2026-03-11T09:35:35.852+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:35.868+0000] {subprocess.py:93} INFO - ----------------------------------
+[2026-03-11T09:35:35.953+0000] {subprocess.py:93} INFO - Processing file: account_details_20260311_093515.csv
+[2026-03-11T09:35:36.002+0000] {subprocess.py:93} INFO - Matched key: account_details
+[2026-03-11T09:35:36.018+0000] {subprocess.py:93} INFO - Using script: load_account.py
+[2026-03-11T09:35:36.026+0000] {subprocess.py:93} INFO - ----------------------------------
+[2026-03-11T09:35:36.086+0000] {subprocess.py:93} INFO - FAILED: account_details_20260311_093515.csv
+[2026-03-11T09:35:36.087+0000] {subprocess.py:93} INFO - Error: Command '['/usr/local/bin/python3', '/opt/***/scripts/load_account.py', '/opt/***/data/incoming/account_details_20260311_093515.csv']' returned non-zero exit status 1.
+[2026-03-11T09:35:36.109+0000] {subprocess.py:93} INFO - Moved to: /opt/***/data/error/20260311_093527_account_details_20260311_093515.csv
+[2026-03-11T09:35:36.121+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:36.170+0000] {subprocess.py:93} INFO - ----------------------------------
+[2026-03-11T09:35:36.171+0000] {subprocess.py:93} INFO - Processing file: transaction_details_20260311_093515.csv
+[2026-03-11T09:35:36.186+0000] {subprocess.py:93} INFO - Matched key: transaction_details
+[2026-03-11T09:35:36.261+0000] {subprocess.py:93} INFO - Using script: load_transaction.py
+[2026-03-11T09:35:36.310+0000] {subprocess.py:93} INFO - ----------------------------------
+[2026-03-11T09:35:36.311+0000] {subprocess.py:93} INFO - FAILED: transaction_details_20260311_093515.csv
+[2026-03-11T09:35:36.312+0000] {subprocess.py:93} INFO - Error: Command '['/usr/local/bin/python3', '/opt/***/scripts/load_transaction.py', '/opt/***/data/incoming/transaction_details_20260311_093515.csv']' returned non-zero exit status 1.
+[2026-03-11T09:35:36.313+0000] {subprocess.py:93} INFO - Moved to: /opt/***/data/error/20260311_093528_transaction_details_20260311_093515.csv
+[2026-03-11T09:35:36.313+0000] {subprocess.py:93} INFO - 
+[2026-03-11T09:35:36.313+0000] {subprocess.py:93} INFO - ----------------------------------
+[2026-03-11T09:35:36.314+0000] {subprocess.py:93} INFO - Processing file: loan_application_details_20260311_093515.csv
+[2026-03-11T09:35:36.317+0000] {subprocess.py:93} INFO - Matched key: loan_application_details
+[2026-03-11T09:35:36.318+0000] {subprocess.py:93} INFO - Using script: load_loan.py
+[2026-03-11T09:35:36.324+0000] {subprocess.py:93} INFO - ----------------------------------
+[2026-03-11T09:35:36.330+0000] {subprocess.py:93} INFO - FAILED: loan_application_details_20260311_093515.csv
+[2026-03-11T09:35:36.330+0000] {subprocess.py:93} INFO - Error: Command '['/usr/local/bin/python3', '/opt/***/scripts/load_loan.py', '/opt/***/data/incoming/loan_application_details_20260311_093515.csv']' returned non-zero exit status 1.
+[2026-03-11T09:35:36.332+0000] {subprocess.py:93} INFO - Moved to: /opt/***/data/error/20260311_093534_loan_application_details_20260311_093515.csv
+[2026-03-11T09:35:36.333+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-11T09:35:36.615+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=finance_data_pipeline, task_id=run_bank_ingestion, execution_date=20260311T093454, start_date=20260311T093522, end_date=20260311T093536
+[2026-03-11T09:35:36.862+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-11T09:35:37.104+0000] {taskinstance.py:3312} INFO - 1 downstream tasks scheduled from follow-on schedule check

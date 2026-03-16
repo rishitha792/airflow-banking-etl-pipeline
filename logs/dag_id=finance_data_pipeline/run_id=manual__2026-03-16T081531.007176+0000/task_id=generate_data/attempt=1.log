@@ -1,0 +1,28 @@
+[2026-03-16T08:15:36.893+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: finance_data_pipeline.generate_data manual__2026-03-16T08:15:31.007176+00:00 [queued]>
+[2026-03-16T08:15:36.919+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: finance_data_pipeline.generate_data manual__2026-03-16T08:15:31.007176+00:00 [queued]>
+[2026-03-16T08:15:36.920+0000] {taskinstance.py:2193} INFO - Starting attempt 1 of 2
+[2026-03-16T08:15:36.955+0000] {taskinstance.py:2217} INFO - Executing <Task(BashOperator): generate_data> on 2026-03-16 08:15:31.007176+00:00
+[2026-03-16T08:15:36.968+0000] {standard_task_runner.py:60} INFO - Started process 1581 to run task
+[2026-03-16T08:15:36.974+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'finance_data_pipeline', 'generate_data', 'manual__2026-03-16T08:15:31.007176+00:00', '--job-id', '52', '--raw', '--subdir', 'DAGS_FOLDER/finance-pipeline-dag.py', '--cfg-path', '/tmp/tmp9jpz1bfc']
+[2026-03-16T08:15:36.980+0000] {standard_task_runner.py:88} INFO - Job 52: Subtask generate_data
+[2026-03-16T08:15:37.180+0000] {task_command.py:423} INFO - Running <TaskInstance: finance_data_pipeline.generate_data manual__2026-03-16T08:15:31.007176+00:00 [running]> on host 7c3c1dda3933
+[2026-03-16T08:15:38.234+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='finance_data_pipeline' AIRFLOW_CTX_TASK_ID='generate_data' AIRFLOW_CTX_EXECUTION_DATE='2026-03-16T08:15:31.007176+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-16T08:15:31.007176+00:00'
+[2026-03-16T08:15:38.246+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-16T08:15:38.254+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /opt/***/scripts/data_generation.py 2026-03-16']
+[2026-03-16T08:15:38.352+0000] {subprocess.py:86} INFO - Output:
+[2026-03-16T08:15:39.668+0000] {subprocess.py:93} INFO - Run Date: 2026-03-16
+[2026-03-16T08:15:39.669+0000] {subprocess.py:93} INFO - Customers: 67
+[2026-03-16T08:15:39.673+0000] {subprocess.py:93} INFO - Accounts: 67
+[2026-03-16T08:15:39.674+0000] {subprocess.py:93} INFO - Transactions per account: 3
+[2026-03-16T08:15:39.680+0000] {subprocess.py:93} INFO - Loans: 11
+[2026-03-16T08:15:39.681+0000] {subprocess.py:93} INFO - Created: /opt/***/data/incoming/customer_details_20260316_081539.csv | Rows: 67
+[2026-03-16T08:15:39.692+0000] {subprocess.py:93} INFO - Created: /opt/***/data/incoming/account_details_20260316_081539.csv | Rows: 67
+[2026-03-16T08:15:39.693+0000] {subprocess.py:93} INFO - Created: /opt/***/data/incoming/transaction_details_20260316_081539.csv | Rows: 201
+[2026-03-16T08:15:39.696+0000] {subprocess.py:93} INFO - Created: /opt/***/data/incoming/loan_application_details_20260316_081539.csv | Rows: 11
+[2026-03-16T08:15:39.697+0000] {subprocess.py:93} INFO - 
+[2026-03-16T08:15:39.714+0000] {subprocess.py:93} INFO - All files generated successfully.
+[2026-03-16T08:15:39.715+0000] {subprocess.py:93} INFO - Output Folder: /opt/***/data/incoming
+[2026-03-16T08:15:39.827+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-16T08:15:39.929+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=finance_data_pipeline, task_id=generate_data, execution_date=20260316T081531, start_date=20260316T081536, end_date=20260316T081539
+[2026-03-16T08:15:40.048+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-16T08:15:40.172+0000] {taskinstance.py:3312} INFO - 1 downstream tasks scheduled from follow-on schedule check

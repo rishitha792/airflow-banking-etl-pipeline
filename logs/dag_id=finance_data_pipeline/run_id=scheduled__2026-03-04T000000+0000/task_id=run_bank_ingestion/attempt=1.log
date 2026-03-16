@@ -1,0 +1,49 @@
+[2026-03-05T08:42:50.585+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: finance_data_pipeline.run_bank_ingestion scheduled__2026-03-04T00:00:00+00:00 [queued]>
+[2026-03-05T08:42:50.618+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: finance_data_pipeline.run_bank_ingestion scheduled__2026-03-04T00:00:00+00:00 [queued]>
+[2026-03-05T08:42:50.619+0000] {taskinstance.py:2193} INFO - Starting attempt 1 of 2
+[2026-03-05T08:42:50.656+0000] {taskinstance.py:2217} INFO - Executing <Task(BashOperator): run_bank_ingestion> on 2026-03-04 00:00:00+00:00
+[2026-03-05T08:42:50.668+0000] {standard_task_runner.py:60} INFO - Started process 6932 to run task
+[2026-03-05T08:42:50.671+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'finance_data_pipeline', 'run_bank_ingestion', 'scheduled__2026-03-04T00:00:00+00:00', '--job-id', '42', '--raw', '--subdir', 'DAGS_FOLDER/finance-pipeline-dag.py', '--cfg-path', '/tmp/tmprd30kb4f']
+[2026-03-05T08:42:50.678+0000] {standard_task_runner.py:88} INFO - Job 42: Subtask run_bank_ingestion
+[2026-03-05T08:42:50.832+0000] {task_command.py:423} INFO - Running <TaskInstance: finance_data_pipeline.run_bank_ingestion scheduled__2026-03-04T00:00:00+00:00 [running]> on host e1b7199303a4
+[2026-03-05T08:42:51.033+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='finance_data_pipeline' AIRFLOW_CTX_TASK_ID='run_bank_ingestion' AIRFLOW_CTX_EXECUTION_DATE='2026-03-04T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-04T00:00:00+00:00'
+[2026-03-05T08:42:51.037+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-05T08:42:51.041+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /opt/***/scripts/bank_detail_script.py']
+[2026-03-05T08:42:51.072+0000] {subprocess.py:86} INFO - Output:
+[2026-03-05T08:42:56.192+0000] {subprocess.py:93} INFO - /usr/local/bin/python3
+[2026-03-05T08:42:56.193+0000] {subprocess.py:93} INFO - Customer file loaded successfully
+[2026-03-05T08:42:56.195+0000] {subprocess.py:93} INFO - Rows: 100
+[2026-03-05T08:42:59.579+0000] {subprocess.py:93} INFO - Transaction file loaded successfully
+[2026-03-05T08:42:59.584+0000] {subprocess.py:93} INFO - Rows: 100
+[2026-03-05T08:43:00.936+0000] {subprocess.py:93} INFO - Loan file loaded successfully
+[2026-03-05T08:43:00.937+0000] {subprocess.py:93} INFO - Rows: 33
+[2026-03-05T08:43:02.164+0000] {subprocess.py:93} INFO - Account file loaded successfully
+[2026-03-05T08:43:02.170+0000] {subprocess.py:93} INFO - Rows: 100
+[2026-03-05T08:43:02.444+0000] {subprocess.py:93} INFO - 
+[2026-03-05T08:43:02.445+0000] {subprocess.py:93} INFO - Processing file: customer_details_05032026_01.csv
+[2026-03-05T08:43:02.445+0000] {subprocess.py:93} INFO - Using script: load_customer.py
+[2026-03-05T08:43:02.446+0000] {subprocess.py:93} INFO - Moved to: /opt/***/data/archive/20260305_084256_customer_details_05032026_01.csv
+[2026-03-05T08:43:02.446+0000] {subprocess.py:93} INFO - SUCCESS: customer_details_05032026_01.csv archived
+[2026-03-05T08:43:02.447+0000] {subprocess.py:93} INFO - 
+[2026-03-05T08:43:02.447+0000] {subprocess.py:93} INFO - 
+[2026-03-05T08:43:02.449+0000] {subprocess.py:93} INFO - Processing file: transaction_details_05032026_01.csv
+[2026-03-05T08:43:02.449+0000] {subprocess.py:93} INFO - Using script: load_transaction.py
+[2026-03-05T08:43:02.450+0000] {subprocess.py:93} INFO - Moved to: /opt/***/data/archive/20260305_084259_transaction_details_05032026_01.csv
+[2026-03-05T08:43:02.450+0000] {subprocess.py:93} INFO - SUCCESS: transaction_details_05032026_01.csv archived
+[2026-03-05T08:43:02.451+0000] {subprocess.py:93} INFO - 
+[2026-03-05T08:43:02.451+0000] {subprocess.py:93} INFO - 
+[2026-03-05T08:43:02.452+0000] {subprocess.py:93} INFO - Processing file: loan_application_details_05032026_01.csv
+[2026-03-05T08:43:02.453+0000] {subprocess.py:93} INFO - Using script: load_loan.py
+[2026-03-05T08:43:02.456+0000] {subprocess.py:93} INFO - Moved to: /opt/***/data/archive/20260305_084301_loan_application_details_05032026_01.csv
+[2026-03-05T08:43:02.456+0000] {subprocess.py:93} INFO - SUCCESS: loan_application_details_05032026_01.csv archived
+[2026-03-05T08:43:02.457+0000] {subprocess.py:93} INFO - 
+[2026-03-05T08:43:02.457+0000] {subprocess.py:93} INFO - 
+[2026-03-05T08:43:02.458+0000] {subprocess.py:93} INFO - Processing file: account_details_05032026_01.csv
+[2026-03-05T08:43:02.458+0000] {subprocess.py:93} INFO - Using script: load_account.py
+[2026-03-05T08:43:02.458+0000] {subprocess.py:93} INFO - Moved to: /opt/***/data/archive/20260305_084302_account_details_05032026_01.csv
+[2026-03-05T08:43:02.459+0000] {subprocess.py:93} INFO - SUCCESS: account_details_05032026_01.csv archived
+[2026-03-05T08:43:02.459+0000] {subprocess.py:93} INFO - 
+[2026-03-05T08:43:02.459+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-05T08:43:02.506+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=finance_data_pipeline, task_id=run_bank_ingestion, execution_date=20260304T000000, start_date=20260305T084250, end_date=20260305T084302
+[2026-03-05T08:43:02.566+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-05T08:43:02.663+0000] {taskinstance.py:3312} INFO - 1 downstream tasks scheduled from follow-on schedule check

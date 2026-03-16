@@ -1,0 +1,18 @@
+[2026-03-09T07:41:07.103+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: finance_data_pipeline.transaction_etl manual__2026-03-07T00:00:00+00:00 [queued]>
+[2026-03-09T07:41:07.120+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: finance_data_pipeline.transaction_etl manual__2026-03-07T00:00:00+00:00 [queued]>
+[2026-03-09T07:41:07.122+0000] {taskinstance.py:2193} INFO - Starting attempt 1 of 2
+[2026-03-09T07:41:07.153+0000] {taskinstance.py:2217} INFO - Executing <Task(BashOperator): transaction_etl> on 2026-03-07 00:00:00+00:00
+[2026-03-09T07:41:07.170+0000] {standard_task_runner.py:60} INFO - Started process 40164 to run task
+[2026-03-09T07:41:07.184+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'finance_data_pipeline', 'transaction_etl', 'manual__2026-03-07T00:00:00+00:00', '--job-id', '107', '--raw', '--subdir', 'DAGS_FOLDER/finance-pipeline-dag.py', '--cfg-path', '/tmp/tmpiubdkro_']
+[2026-03-09T07:41:07.187+0000] {standard_task_runner.py:88} INFO - Job 107: Subtask transaction_etl
+[2026-03-09T07:41:07.286+0000] {task_command.py:423} INFO - Running <TaskInstance: finance_data_pipeline.transaction_etl manual__2026-03-07T00:00:00+00:00 [running]> on host 46211d0da588
+[2026-03-09T07:41:07.453+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='finance_data_pipeline' AIRFLOW_CTX_TASK_ID='transaction_etl' AIRFLOW_CTX_EXECUTION_DATE='2026-03-07T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-07T00:00:00+00:00'
+[2026-03-09T07:41:07.460+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-09T07:41:07.462+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /opt/***/scripts/transaction_etl.py']
+[2026-03-09T07:41:07.491+0000] {subprocess.py:86} INFO - Output:
+[2026-03-09T07:41:08.789+0000] {subprocess.py:93} INFO - No new transactions.
+[2026-03-09T07:41:08.795+0000] {subprocess.py:93} INFO - Transaction ETL Completed Successfully
+[2026-03-09T07:41:08.896+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-09T07:41:08.930+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=finance_data_pipeline, task_id=transaction_etl, execution_date=20260307T000000, start_date=20260309T074107, end_date=20260309T074108
+[2026-03-09T07:41:08.975+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-09T07:41:09.011+0000] {taskinstance.py:3312} INFO - 1 downstream tasks scheduled from follow-on schedule check

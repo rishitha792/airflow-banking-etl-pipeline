@@ -1,0 +1,19 @@
+[2026-03-09T09:15:03.230+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: finance_data_pipeline.loan_etl manual__2026-03-05T00:00:00+00:00 [queued]>
+[2026-03-09T09:15:03.240+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: finance_data_pipeline.loan_etl manual__2026-03-05T00:00:00+00:00 [queued]>
+[2026-03-09T09:15:03.242+0000] {taskinstance.py:2193} INFO - Starting attempt 4 of 5
+[2026-03-09T09:15:03.266+0000] {taskinstance.py:2217} INFO - Executing <Task(BashOperator): loan_etl> on 2026-03-05 00:00:00+00:00
+[2026-03-09T09:15:03.295+0000] {standard_task_runner.py:60} INFO - Started process 3927 to run task
+[2026-03-09T09:15:03.316+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'finance_data_pipeline', 'loan_etl', 'manual__2026-03-05T00:00:00+00:00', '--job-id', '163', '--raw', '--subdir', 'DAGS_FOLDER/finance-pipeline-dag.py', '--cfg-path', '/tmp/tmpmyh7fmzb']
+[2026-03-09T09:15:03.319+0000] {standard_task_runner.py:88} INFO - Job 163: Subtask loan_etl
+[2026-03-09T09:15:03.441+0000] {task_command.py:423} INFO - Running <TaskInstance: finance_data_pipeline.loan_etl manual__2026-03-05T00:00:00+00:00 [running]> on host 98a73a3373cf
+[2026-03-09T09:15:03.615+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='finance_data_pipeline' AIRFLOW_CTX_TASK_ID='loan_etl' AIRFLOW_CTX_EXECUTION_DATE='2026-03-05T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='4' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-05T00:00:00+00:00'
+[2026-03-09T09:15:03.619+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-09T09:15:03.626+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /opt/***/scripts/loan_etl.py 2026-03-05']
+[2026-03-09T09:15:03.697+0000] {subprocess.py:86} INFO - Output:
+[2026-03-09T09:15:05.399+0000] {subprocess.py:93} INFO - 60 loan records updated.
+[2026-03-09T09:15:05.401+0000] {subprocess.py:93} INFO - 20 new loan records inserted.
+[2026-03-09T09:15:05.406+0000] {subprocess.py:93} INFO - Loan ETL Completed Successfully
+[2026-03-09T09:15:05.761+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-09T09:15:05.855+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=finance_data_pipeline, task_id=loan_etl, execution_date=20260305T000000, start_date=20260309T091503, end_date=20260309T091505
+[2026-03-09T09:15:05.943+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-09T09:15:06.009+0000] {taskinstance.py:3312} INFO - 1 downstream tasks scheduled from follow-on schedule check

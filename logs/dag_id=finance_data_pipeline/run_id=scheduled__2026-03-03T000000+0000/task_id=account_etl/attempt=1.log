@@ -1,0 +1,18 @@
+[2026-03-04T09:03:41.026+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: finance_data_pipeline.account_etl scheduled__2026-03-03T00:00:00+00:00 [queued]>
+[2026-03-04T09:03:41.050+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: finance_data_pipeline.account_etl scheduled__2026-03-03T00:00:00+00:00 [queued]>
+[2026-03-04T09:03:41.058+0000] {taskinstance.py:2193} INFO - Starting attempt 1 of 2
+[2026-03-04T09:03:41.081+0000] {taskinstance.py:2217} INFO - Executing <Task(BashOperator): account_etl> on 2026-03-03 00:00:00+00:00
+[2026-03-04T09:03:41.091+0000] {standard_task_runner.py:60} INFO - Started process 628 to run task
+[2026-03-04T09:03:41.096+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'finance_data_pipeline', 'account_etl', 'scheduled__2026-03-03T00:00:00+00:00', '--job-id', '30', '--raw', '--subdir', 'DAGS_FOLDER/finance-pipeline-dag.py', '--cfg-path', '/tmp/tmpnxqnauhb']
+[2026-03-04T09:03:41.104+0000] {standard_task_runner.py:88} INFO - Job 30: Subtask account_etl
+[2026-03-04T09:03:41.207+0000] {task_command.py:423} INFO - Running <TaskInstance: finance_data_pipeline.account_etl scheduled__2026-03-03T00:00:00+00:00 [running]> on host e1b7199303a4
+[2026-03-04T09:03:41.450+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='finance_data_pipeline' AIRFLOW_CTX_TASK_ID='account_etl' AIRFLOW_CTX_EXECUTION_DATE='2026-03-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-03T00:00:00+00:00'
+[2026-03-04T09:03:41.456+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-04T09:03:41.467+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 /opt/***/scripts/account_etl.py']
+[2026-03-04T09:03:41.500+0000] {subprocess.py:86} INFO - Output:
+[2026-03-04T09:03:43.464+0000] {subprocess.py:93} INFO - 100 new records inserted into account_target
+[2026-03-04T09:03:43.465+0000] {subprocess.py:93} INFO - Account ETL Completed Successfully 🚀
+[2026-03-04T09:03:43.815+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-04T09:03:43.918+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=finance_data_pipeline, task_id=account_etl, execution_date=20260303T000000, start_date=20260304T090341, end_date=20260304T090343
+[2026-03-04T09:03:43.997+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-04T09:03:44.067+0000] {taskinstance.py:3312} INFO - 1 downstream tasks scheduled from follow-on schedule check

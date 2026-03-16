@@ -1,0 +1,1 @@
+[2026-03-05T10:16:30.042+0000] {scheduler_job_runner.py:780} ERROR - Executor reports task instance <TaskInstance: finance_data_pipeline.generate_data manual__2026-03-05T09:56:12.382936+00:00 [queued]> finished (failed) although the task says it's queued. (Info: None) Was the task killed externally?
